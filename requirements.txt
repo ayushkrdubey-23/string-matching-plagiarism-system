@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+python-multipart
+nltk
+scikit-learn
+numpy
+pdfminer.six
+python-docx

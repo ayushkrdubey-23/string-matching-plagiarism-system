@@ -1,0 +1,14 @@
+
+PLAGIARISM DETECTOR REPORT
+Generated: 2026-06-07 12:40:46.674657
+
+----------------------------------
+Final Score: 71.91%
+Risk Level: MEDIUM PLAGIARISM ⚠️
+----------------------------------
+
+Exact Score (KMP): 100
+Rabin-Karp Score: 100
+Jaccard Score: 6.38
+
+Text Length: 203

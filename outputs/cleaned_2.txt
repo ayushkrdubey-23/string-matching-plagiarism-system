@@ -1,0 +1,1 @@
+plagiarism detection is very important in universities and academic systems it helps to identify copied content and similar documents using algorithms like kmp and hashing

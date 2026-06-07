@@ -1,0 +1,3 @@
+Plagiarism detection is an important system in academic institutions.
+It is used to detect copied content from different sources.
+This project demonstrates string matching algorithms like KMP and Rabin-Karp.

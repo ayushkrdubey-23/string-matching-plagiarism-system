@@ -1,0 +1,1 @@
+{'final_score': 71.91, 'exact_score': 100, 'rk_score': 100, 'jaccard_score': 6.38, 'risk_level': 'MEDIUM PLAGIARISM ⚠️', 'text_length': 203}

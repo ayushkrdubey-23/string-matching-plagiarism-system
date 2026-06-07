@@ -1,0 +1,1 @@
+plagiarism detection is an important system in academic institutions it is used to detect copied content from different sources this project demonstrates string matching algorithms like kmp and rabinkarp
